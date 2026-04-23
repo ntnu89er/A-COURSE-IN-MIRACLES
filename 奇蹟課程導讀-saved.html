@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第151課 萬物都是上主天音的迴響</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        serene: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        accent: {
+                            gold: '#C5A059',
+                            teal: '#2D5A5E',
+                        },
+                        background: '#FCFBF9', // Warm off-white
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1.5s ease-out forwards',
+                        'slide-up': 'slideUp 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FCFBF9;
+            color: #334155;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        .glass-player {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Customizing Audio Player Appearance */
+        audio::-webkit-media-controls-panel {
+            background-color: rgba(252, 251, 249, 0.9);
+        }
+
+        .article-gradient {
+            background: linear-gradient(180deg, rgba(252, 251, 249, 0) 0%, rgba(252, 251, 249, 1) 100%);
+        }
+
+        .hero-image-container img {
+            width: 100%;
+            height: auto;
+            max-height: 70vh;
+            object-fit: cover;
+            border-radius: 4px;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hero-image-container:hover img {
+            transform: scale(1.02);
+        }
+
+        .content-shadow {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body class="font-sans selection:bg-accent-gold/20 selection:text-accent-teal">
+
+    <!-- Header Section -->
+    <header class="pt-16 pb-12 px-6 text-center animate-fade-in">
+        <div class="max-w-4xl mx-auto">
+            <span class="inline-block text-accent-gold font-serif tracking-[0.2em] text-sm mb-4 opacity-80 uppercase">A Course in Miracles</span>
+            <h1 class="text-3xl md:text-5xl font-serif font-bold text-serene-900 leading-tight md:leading-snug content-shadow">
+                第151課 <br class="md:hidden"> 萬物都是上主天音的迴響
+            </h1>
+            <div class="w-16 h-0.5 bg-accent-gold/40 mx-auto mt-8"></div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-screen-xl mx-auto px-4 md:px-8 mb-24">
+        
+        <!-- Hero Image -->
+        <section class="hero-image-container mb-12 animate-slide-up overflow-hidden rounded-lg shadow-2xl shadow-serene-900/5">
+            <img src='https://opal.google/board/blobs/11342eea-aead-4f3f-93fd-d532b188ad3c' alt='萬物都是上主天音的迴響' />
+        </section>
+
+        <!-- Player & Content Container -->
+        <div class="max-w-3xl mx-auto">
+            
+            <!-- Narration Player Component -->
+            <section class="glass-player p-6 rounded-2xl mb-12 animate-slide-up flex flex-col md:flex-row items-center gap-4 border-l-4 border-l-accent-gold" style="animation-delay: 0.2s;">
+                <div class="flex-shrink-0 bg-accent-teal text-white p-3 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                </div>
+                <div class="flex-grow w-full">
+                    <p class="text-xs font-serif text-serene-700 mb-2 tracking-wide font-medium uppercase italic">聆聽課文導讀 Narrated Audio</p>
+                    <audio src='https://opal.google/board/blobs/cde4fed3-b5f5-4ff9-8c9b-81c32f4343fb' controls class="w-full h-10 outline-none"></audio>
+                </div>
+            </section>
+
+            <!-- Article Body -->
+            <article class="prose prose-lg max-w-none animate-slide-up" style="animation-delay: 0.4s;">
+                <div class="space-y-8 text-serene-800 leading-relaxed text-lg md:text-xl">
+                    <p class="first-letter:text-5xl first-letter:font-serif first-letter:text-accent-gold first-letter:mr-3 first-letter:float-left">
+                        W-151.11.祂會從中挑出一些合乎真理的部分，揚棄那些只反映無聊夢境的倒影。2祂還會根據渾然一體且千古不易的唯一思想座標，重新詮釋你所見到的一切，所有的經歷、外境，以及好似影響到你的每一事件。
+                    </p>
+                    <p class="relative pl-6 border-l-2 border-accent-gold/20 italic text-serene-700">
+                        3於是，你就會在仇恨之上看到愛，在變化中看出一貫性，在罪中看見純潔，你會看到人間充滿了上天的祝福。
+                    </p>
+                </div>
+            </article>
+
+            <!-- Subtle Decorative Element -->
+            <div class="mt-20 text-center animate-fade-in" style="animation-delay: 0.8s;">
+                <div class="inline-block p-4">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-accent-gold/30">
+                        <path d="M20 0L22.5 17.5L40 20L22.5 22.5L20 40L17.5 22.5L0 20L17.5 17.5L20 0Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <p class="text-xs tracking-widest text-serene-300 font-serif uppercase">Inner Peace & Clarity</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Simple scroll reveal effect for the article paragraphs
+        window.addEventListener('scroll', () => {
+            const paragraphs = document.querySelectorAll('article p');
+            paragraphs.forEach(p => {
+                const rect = p.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.9) {
+                    p.style.opacity = '1';
+                    p.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Initialize styles for reveal
+        document.querySelectorAll('article p').forEach(p => {
+            p.style.opacity = '0';
+            p.style.transform = 'translateY(10px)';
+            p.style.transition = 'all 0.8s ease-out';
+        });
+        
+        // Trigger first one immediately
+        setTimeout(() => {
+            window.dispatchEvent(new Event('scroll'));
+        }, 500);
+    </script>
+</body>
+</html>
